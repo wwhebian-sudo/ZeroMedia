@@ -1,0 +1,21 @@
+{
+  "name": "zeromedia",
+  "displayName": "ZeroMedia",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "license": "MIT",
+  "entry": "/usr/share/APPLaunch/applications/zeromedia.desktop",
+  "icon": "assets/zeromedia.png",
+  "store": {
+    "title": "ZeroMedia",
+    "summary": "Minimalist dark pocket media center: local music/video, QQ Music, Baidu Netdisk, radio & e-books.",
+    "categories": ["Media", "Tools"],
+    "share_code": "ZMED",
+    "screenshots": [
+      "screenshots/01_demo.png",
+      "screenshots/02_demo.png",
+      "screenshots/03_demo.png",
+      "screenshots/04_demo.png"
+    ]
+  }
+}

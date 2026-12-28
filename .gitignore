@@ -1,0 +1,18 @@
+# Built binaries & release artifacts
+zeromedia
+zeromedia.new
+*.deb
+*.mp4
+dist/
+build/
+tmp/
+.DS_Store
+Thumbs.db
+
+# Local helper/diagnostic scripts
+check_*.py
+diag_*.py
+find_*.py
+test_*.py
+deploy.py
+build_deb.py
